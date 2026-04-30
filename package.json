@@ -1,13 +1,15 @@
 {
   "name": "aarohi-bot",
   "version": "1.0.0",
-  "description": "Aarohi AI Telegram Chatbot",
-  "main": "bot.js",
+  "main": "bot_v3.js",
   "scripts": {
-    "start": "node bot.js"
+    "start": "node bot_v3.js"
   },
   "dependencies": {
     "node-telegram-bot-api": "^0.64.0",
     "node-fetch": "^2.7.0"
+  },
+  "engines": {
+    "node": "18.x"
   }
 }
